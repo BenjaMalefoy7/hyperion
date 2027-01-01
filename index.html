@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Hyperion</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://dhsycurluqmdropnhzgk.supabase.co">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="hyperion.webmanifest">
+<link rel="apple-touch-icon" href="icones/180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hyperion">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0a2a1f">
+<link rel="stylesheet" href="telephone.css">
+</head>
+<body>
+<main id="page"></main>
+<div id="propose" hidden></div>
+<form id="barre">
+  <button id="anse" type="button" aria-label="Ouvrir la roue"></button>
+  <input id="saisie" autocomplete="off" enterkeyhint="done" maxlength="500">
+  <button id="noter" type="submit">Noter</button>
+  <button id="sortie" type="button">Dépense</button>
+  <button id="rentree" type="button">Rentrée</button>
+  <button id="envoyer" type="button">Envoyer vers l’ordinateur</button>
+  <button id="vu" type="button">J’ai tout vu</button>
+</form>
+<input id="choisir" type="file" multiple hidden accept="image/jpeg,image/png,image/gif,image/webp,video/*,audio/*">
+<div id="dire" role="status" hidden></div>
+<dialog id="feuille"></dialog>
+<dialog id="voile" aria-label="La roue"></dialog>
+<script type="module" src="telephone.js"></script>
+</body>
+</html>
